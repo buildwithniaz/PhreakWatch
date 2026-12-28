@@ -149,8 +149,8 @@ flowchart LR
 
 ## Tested
 
-- **Against Wireshark:** a recording with every kind of message is decoded by both programs, and the
-  results are compared value by value. This runs on GitHub for every change.
+- **Against Wireshark:** a recording of normal traffic and all 26 attacks is decoded by both programs,
+  and 28 fields are compared value by value. This runs on GitHub for every change.
 - **Against itself:** whole days in the simulator, with and without attacks. Any missed attack and any
   false alarm fails the test.
 - **Against public captures** from the Wireshark project: 985 messages with 119 different operations

@@ -101,11 +101,11 @@ What each attack does is described in [ATTACKS.md](ATTACKS.md).
 
 ## Does it read packets correctly?
 
-PhreakWatch has its own decoders, so they are checked against Wireshark. The test makes a recording
-with every kind of message, reads it with both programs, and compares the results value by value. It
-runs again for every change on GitHub.
+PhreakWatch has its own decoders, so they are checked against Wireshark. The test makes a recording of
+normal traffic and all 26 attacks, reads it with both programs, and compares 28 fields value by value.
+It runs again for every change on GitHub.
 
-Last result: 233,150 values from 22,197 packets, no difference.
+Last result: 241,340 values from 23,030 packets, no difference, with Wireshark 4.2 and with 4.6.
 
 ```bash
 npm run oracle   # needs tshark, the command line version of Wireshark
