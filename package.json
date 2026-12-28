@@ -1,0 +1,47 @@
+{
+  "name": "phreakwatch",
+  "version": "1.0.0",
+  "description": "An intrusion detection system for mobile phone networks: it catches SS7 and Diameter signalling attacks and explains them in plain words.",
+  "license": "MIT",
+  "author": "Niaz Mahmud",
+  "homepage": "https://buildwithniaz.github.io/PhreakWatch/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/buildwithniaz/PhreakWatch.git"
+  },
+  "bugs": "https://github.com/buildwithniaz/PhreakWatch/issues",
+  "type": "module",
+  "bin": {
+    "phreakwatch": "bin/phreakwatch.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "oracle": "sh test/oracle/run.sh",
+    "demo": "node bin/phreakwatch.js demo"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "ss7",
+    "diameter",
+    "sigtran",
+    "map",
+    "telecom",
+    "security",
+    "ids",
+    "firewall",
+    "mobile-network",
+    "signalling"
+  ],
+  "files": [
+    "bin/",
+    "src/",
+    "app/",
+    "docs/",
+    "samples/",
+    "index.html",
+    "README.md",
+    "LICENSE"
+  ]
+}

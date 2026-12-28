@@ -1,0 +1,197 @@
+{
+  "name": "Shapla Mobile",
+  "country": "BD",
+  "imsi": [
+    "47099"
+  ],
+  "numbers": [
+    "88010"
+  ],
+  "addresses": [
+    "8801099"
+  ],
+  "realms": [
+    "epc.mnc099.mcc470.3gppnetwork.org"
+  ],
+  "outside": {
+    "ip": [
+      "203.0.113."
+    ]
+  },
+  "places": [
+    {
+      "id": "X1",
+      "name": "Atlantis",
+      "calling": [
+        "990"
+      ],
+      "mcc": [
+        "990"
+      ],
+      "lat": 33,
+      "lon": -31,
+      "radius": 0,
+      "invented": true
+    },
+    {
+      "id": "X2",
+      "name": "Null Island",
+      "calling": [
+        "999"
+      ],
+      "mcc": [
+        "999"
+      ],
+      "lat": 0,
+      "lon": 0,
+      "radius": 0,
+      "invented": true
+    },
+    {
+      "id": "X3",
+      "name": "Nowhere Island",
+      "calling": [
+        "997"
+      ],
+      "mcc": [
+        "997"
+      ],
+      "lat": 18,
+      "lon": 88.5,
+      "radius": 0,
+      "invented": true
+    }
+  ],
+  "partners": [
+    {
+      "name": "Ganga Cellular",
+      "country": "IN",
+      "imsi": [
+        "40499"
+      ],
+      "addresses": [
+        "9100"
+      ],
+      "realms": [
+        "epc.mnc099.mcc404.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Irrawaddy Tel",
+      "country": "MM",
+      "imsi": [
+        "41499"
+      ],
+      "addresses": [
+        "9500"
+      ],
+      "realms": [
+        "epc.mnc099.mcc414.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Dune Mobile",
+      "country": "AE",
+      "imsi": [
+        "42499"
+      ],
+      "addresses": [
+        "97100"
+      ],
+      "realms": [
+        "epc.mnc099.mcc424.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Najd Telecom",
+      "country": "SA",
+      "imsi": [
+        "42099"
+      ],
+      "addresses": [
+        "96600"
+      ],
+      "realms": [
+        "epc.mnc099.mcc420.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Hibiscus Mobile",
+      "country": "MY",
+      "imsi": [
+        "50299"
+      ],
+      "addresses": [
+        "6000"
+      ],
+      "realms": [
+        "epc.mnc099.mcc502.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Merlion Mobile",
+      "country": "SG",
+      "imsi": [
+        "52599"
+      ],
+      "addresses": [
+        "6500"
+      ],
+      "realms": [
+        "epc.mnc099.mcc525.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Albion Wireless",
+      "country": "GB",
+      "imsi": [
+        "23499"
+      ],
+      "addresses": [
+        "4400"
+      ],
+      "realms": [
+        "epc.mnc099.mcc234.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Liberty Cell",
+      "country": "US",
+      "imsi": [
+        "310999"
+      ],
+      "addresses": [
+        "100"
+      ],
+      "realms": [
+        "epc.mnc999.mcc310.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Atlantis Telecom",
+      "country": "X1",
+      "imsi": [
+        "99001"
+      ],
+      "addresses": [
+        "99000"
+      ],
+      "realms": [
+        "epc.mnc001.mcc990.3gppnetwork.org"
+      ]
+    },
+    {
+      "name": "Nowhere Island Telecom",
+      "country": "X3",
+      "imsi": [
+        "99701"
+      ],
+      "addresses": [
+        "99700"
+      ],
+      "realms": [
+        "epc.mnc001.mcc997.3gppnetwork.org"
+      ]
+    }
+  ]
+}

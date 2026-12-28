@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhreakWatch: attack a phone network, watch it get caught</title>
+<meta name="description" content="An intrusion detection system for mobile phone networks. Try 26 real SS7 and Diameter attack techniques on a simulated operator in your browser, and see how each one is caught.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1a18" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PhreakWatch: attack a phone network, watch it get caught">
+<meta property="og:description" content="Steal a bank code from a simulated mobile operator in your browser. Then switch on the detector and try again.">
+<meta property="og:image" content="https://buildwithniaz.github.io/PhreakWatch/docs/images/thumbnail.jpg">
+<meta property="og:url" content="https://buildwithniaz.github.io/PhreakWatch/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="app/icon.svg" type="image/svg+xml">
+<link rel="preload" href="app/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app/style.css">
+<script type="module" src="app/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#lab">Skip to the simulator</a>
+
+<header class="top">
+  <a class="brand" href="#top" id="top">
+    <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><use href="app/icon.svg#mark"></use></svg>
+    PhreakWatch
+  </a>
+  <nav aria-label="Page">
+    <a href="#inspector">Packets</a>
+    <a href="#check">Your capture</a>
+    <a href="#filters">Compare</a>
+    <a href="#how">How it works</a>
+    <a class="code" href="https://github.com/buildwithniaz/PhreakWatch">Code on GitHub</a>
+  </nav>
+</header>
+
+<main>
+<section id="lab" aria-label="Simulator">
+  <div class="lead">
+    <h1>Attack a phone network. Watch it get caught.</h1>
+    <div class="lead-side">
+      <p>A small mobile operator with 120 customers runs inside this page. You are the attacker, and PhreakWatch guards the border. It is all simulated: nothing leaves your browser.</p>
+    </div>
+  </div>
+
+  <div class="field" id="field">
+    <div class="controls">
+      <button class="go" id="go" type="button" disabled>Starting the network…</button>
+      <fieldset class="mode">
+        <legend>PhreakWatch</legend>
+        <label><input type="radio" name="mode" value="watch" checked><span>Only watches</span></label>
+        <label><input type="radio" name="mode" value="protect"><span>Protects</span></label>
+      </fieldset>
+    </div>
+    <div id="map"></div>
+    <div class="caption" aria-live="polite"><p id="caption">Ordinary life: people text, call, travel and come home.</p></div>
+    <dl class="counts">
+      <div><dt>Time in Dhaka</dt><dd id="clock">--:--</dd></div>
+      <div><dt>Messages checked</dt><dd id="checked">0</dd></div>
+      <div><dt>Alerts</dt><dd id="alerts">0</dd></div>
+      <div><dt>Stopped</dt><dd id="stopped">0</dd></div>
+    </dl>
+  </div>
+
+  <div class="columns">
+    <section class="column attacker" aria-labelledby="attacker-title">
+      <h2 id="attacker-title">You, the attacker</h2>
+      <ol class="screen" id="screen" aria-live="polite" aria-label="What the attacker sees"></ol>
+      <ul id="attacks"></ul>
+    </section>
+    <section class="column victim" aria-labelledby="victim-title">
+      <h2 id="victim-title">The customer</h2>
+      <div id="phone"></div>
+    </section>
+    <section class="column guard" aria-labelledby="guard-title">
+      <h2 id="guard-title">PhreakWatch</h2>
+      <div id="story" aria-live="polite"></div>
+    </section>
+  </div>
+  <details class="all" id="all"></details>
+</section>
+
+<section id="inspector" class="wide" aria-labelledby="inspector-title">
+  <h2 id="inspector-title">Look inside a message</h2>
+  <p class="intro">Every message in the simulator is a real packet: the same bytes that travel between operators. Point at a line to see its bytes, or at a byte to see what it means. The download opens in Wireshark.</p>
+  <div id="packets"></div>
+</section>
+
+<section id="check" class="wide" aria-labelledby="check-title">
+  <h2 id="check-title">Check your own capture</h2>
+  <p class="intro">PhreakWatch also reads real captures of SS7 and Diameter links. The file stays on your computer: this page has no server.</p>
+  <div id="checker"></div>
+</section>
+
+<section id="filters" class="wide" aria-labelledby="filters-title">
+  <h2 id="filters-title">What simple filters miss</h2>
+  <p class="intro">When the <a href="https://www.enisa.europa.eu/publications/signalling-security-in-telecom-ss7-diameter-5g">EU’s cyber security agency asked 39 operators in 2018</a>, 76% watched for operations that are always forbidden. Only about 43% checked the ones that can be normal or an attack. The same 26 attacks against three defences:</p>
+  <div id="comparison"></div>
+</section>
+
+<section id="how" class="wide text" aria-labelledby="how-title">
+  <h2 id="how-title">Why this works, and how it is caught</h2>
+  <div class="answers">
+    <div>
+      <h3>Phone networks trust each other</h3>
+      <p>Networks all over the world talk to each other so that your phone works abroad. The language for this, SS7, was designed when a few state companies knew each other. It never asks who is really speaking. 4G networks use Diameter, which has the same weakness.</p>
+      <p>Today, access can be rented. Whoever has it can ask any network where a customer is, or claim that a phone has just arrived in another country. From then on that customer’s texts, bank codes included, go to the attacker.</p>
+    </div>
+    <div>
+      <h3>Every message is judged by its story</h3>
+      <p>Most attacks use normal messages at the wrong moment. So PhreakWatch remembers where each phone is, who may ask what about whom, and what came before. It notices a phone that is in Dhaka and nine minutes later in Atlantis, or a route question that no text ever follows.</p>
+      <p>When a registration or a request for radio keys is possible but odd, it pages the phone at its last switch. If the phone answers there, the message is false.</p>
+    </div>
+    <div>
+      <h3>What it cannot do</h3>
+      <p>It has been tested on simulated traffic and on public sample captures, not in a live network. It reads the signalling between operators, so it does not see fake masts, malware on phones or stolen passwords. It does not read 5G signalling yet.</p>
+      <p>A real operator would run it next to its signalling firewall, first only watching.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>PhreakWatch is open source under the MIT licence, made by <a href="https://github.com/buildwithniaz">Niaz Mahmud</a>. It is an independent project. Shapla Mobile, all other operators, people and numbers on this page are invented.</p>
+  <p>Map: <a href="https://www.naturalearthdata.com">Natural Earth</a>. Typeface: Bricolage Grotesque, <a href="app/fonts/OFL.txt">Open Font License</a>.</p>
+</footer>
+</body>
+</html>
