@@ -19,7 +19,7 @@ is included, so you can try the attacks without touching a real network.
 - **It knows the story, not only the message.** Most attacks use normal messages at the wrong moment.
   PhreakWatch remembers where every phone is, so it sees that nobody can be in Dhaka and one hour later
   in Atlantis.
-- **26 attacks to play with,** from "find a phone" to the trick that surveillance companies have used
+- **26 attacks to play with,** from "find a phone" to the trick that a surveillance company has used
   since 2024 to get past firewalls. Watch what the attacker sees, what the victim sees, and what
   PhreakWatch says.
 - **23 rules in plain words.** Every alarm says what happened, how PhreakWatch knows, what was lost, and
